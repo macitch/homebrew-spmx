@@ -1,8 +1,8 @@
 class Spmx < Formula
   desc "Dependency tools for Swift Package Manager"
   homepage "https://github.com/macitch/spmx"
-  url "https://github.com/macitch/spmx/releases/download/v0.2.0/spmx-0.2.0-macos.tar.gz"
-  sha256 "6033e035a54aadbdc7bfb3462fe416fb771196e98737cbf378251b6d4983f416"
+  url "https://github.com/macitch/spmx/releases/download/v0.2.1/spmx-0.2.1-macos.tar.gz"
+  sha256 "df3858bc9d5bb09a19911e377b0609c067517ed85fb6fd4128a80a3b58179d1d"
   license "MIT"
   head "https://github.com/macitch/spmx.git", branch: "main"
 
